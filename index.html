@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adarsh’s Portfolio</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.45 Arial, sans-serif;
+           background: #eef3f8; color: #23334a; }
+    header, footer { padding: 14px; text-align: center;
+                     background: #193550; color: white; }
+    h1, h2, h3, p { margin: 0 0 8px; }
+    nav a { display: inline-block; margin: 4px 8px; color: white; }
+    main { max-width: 980px; margin: auto; padding: 12px; }
+    section { padding: 14px; margin-bottom: 10px;
+              background: white; border-radius: 6px; }
+    .intro { display: flex; align-items: flex-start; gap: 16px; }
+    ul { margin: 0; padding-left: 22px; }
+    .skills { columns: 2; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr);
+             gap: 10px; }
+    article { border: 1px solid #b7c8da; padding: 10px;
+              border-radius: 5px; }
+    label { display: block; margin-top: 5px; }
+    input, textarea { width: 100%; padding: 5px; font: inherit;
+                      border: 1px solid #8195ab; border-radius: 4px; }
+    textarea { resize: vertical; }
+    button { background: #185b9d; color: white; padding: 7px 16px;
+             border: 0; border-radius: 4px; font: inherit; }
+    /* Stack the layout on narrow screens. */
+    @media (max-width: 640px) {
+      .intro { flex-direction: column; }
+      .cards { grid-template-columns: 1fr; }
+      .skills { columns: 1; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Adarsh’s Portfolio</h1>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="intro">
+        <!-- An embedded placeholder keeps the page self-contained. -->
+        <img width="80" height="80" alt="Generic profile silhouette"
+          src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'
+          viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8'
+          fill='%23e2e8f0'/%3E%3Ccircle cx='32' cy='22' r='10'
+          fill='%23193550'/%3E%3Cpath d='M13 54a19 19 0 0 1 38 0Z'
+          fill='%23193550'/%3E%3C/svg%3E">
+        <div>
+          <p>Hi, I’m Adarsh, a Computer Science Engineering student
+            interested in programming, software development, web
+            technologies, Artificial Intelligence, and Machine Learning.</p>
+          <p>I enjoy learning new technologies, understanding how things
+            work, and building practical projects that solve real-world
+            problems.</p>
+          <p><strong>Interests:</strong> Software Development, Web Development,
+            Artificial Intelligence, Machine Learning, Problem Solving,
+            and Emerging Technologies.</p>
+        </div>
+      </div>
+    </section>
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>C Programming</li>
+        <li>Python</li>
+        <li>Programming Fundamentals</li>
+        <li>Data Structures (Learning)</li>
+      </ul>
+    </section>
+    <section id="projects">
+      <h2>Projects</h2>
+      <p>Beginner project samples</p>
+      <div class="cards">
+        <article>
+          <h3>Student Portfolio Website</h3>
+          <p>A personal portfolio webpage created using HTML and CSS
+            to display personal information, skills, and projects.</p>
+        </article>
+        <article>
+          <h3>Basic Calculator</h3>
+          <p>A simple calculator project designed to perform basic
+            mathematical operations.</p>
+        </article>
+        <article>
+          <h3>To-Do List</h3>
+          <p>A basic task management webpage for organizing daily
+            activities.</p>
+        </article>
+      </div>
+    </section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Demo form: Messages are not delivered because there is no backend.</p>
+      <!-- Fields have no name attributes so demo values aren't sent. -->
+      <form action="#contact" method="get">
+        <label for="name">Name</label>
+        <input id="name" type="text" autocomplete="name" required>
+        <label for="email">Email</label>
+        <input id="email" type="email" autocomplete="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" rows="2" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+  <footer>Adarsh | Computer Science Engineering Student</footer>
+</body>
+</html>
