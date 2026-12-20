@@ -1,16 +1,27 @@
 # Adarsh’s Student Portfolio
 
-I built this single-page portfolio for my web development internship assignment. It introduces me as a Computer Science Engineering student and shares my skills, interests, and sample project ideas.
+A responsive, single-page portfolio introducing Adarsh, a Computer Science Engineering student, and showcasing skills, interests, and beginner project samples.
 
-## What’s on the page
+**Live demo:** URL pending verification.
 
-- An About section and a skills list
-- Three sample project cards: Student Portfolio Website, Basic Calculator, and To-Do List
-- A demo contact form with name, email, and message fields
-- A layout that adjusts to desktop and mobile screens
+## Features
 
-## How to open it
+- About, skills, projects, and contact sections with in-page navigation
+- Responsive layout for desktop and mobile screens
+- Dark/light theme toggle
+- Client-side contact-form validation; messages are not sent
+- Back-to-top button
 
-Download or clone the repository, keeping `index.html`, `style.css`, and `script.js` together in the same folder. Open `index.html` in a web browser. The page uses separate HTML, CSS, and JavaScript files; no installation is needed.
+## Technologies
 
-The contact form is for demonstration only. It does not send messages.
+HTML5, CSS3, JavaScript, and GitHub Pages (deployment status to be confirmed).
+
+## Project files
+
+- `index.html` — page content and contact form
+- `style.css` — layout, themes, and responsive styles
+- `script.js` — theme, form validation, and back-to-top interactions
+
+## Run locally
+
+Clone or download this repository, keep the three files together in one folder, and open `index.html` in a browser. No build step or dependencies are required.
