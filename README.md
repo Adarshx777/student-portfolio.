@@ -11,6 +11,6 @@ I built this single-page portfolio for my web development internship assignment.
 
 ## How to open it
 
-Download `index.html` and open it in a web browser. The page uses HTML5 and CSS3, with all styles in the same file. No installation is needed.
+Download or clone the repository, keeping `index.html`, `style.css`, and `script.js` together in the same folder. Open `index.html` in a web browser. The page uses separate HTML, CSS, and JavaScript files; no installation is needed.
 
 The contact form is for demonstration only. It does not send messages.

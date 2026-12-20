@@ -21,28 +21,49 @@ function isValidEmail(email) {
   return emailPattern.test(email);
 }
 
+function showEmailError(message) {
+  emailError.textContent = message;
+  emailInput.classList.add("input-error");
+  emailInput.setAttribute("aria-invalid", "true");
+}
+
+function clearEmailError() {
+  emailError.textContent = "";
+  emailInput.classList.remove("input-error");
+  emailInput.removeAttribute("aria-invalid");
+}
+
+function handleEmailInvalid(event) {
+  event.preventDefault();
+  const message = emailInput.validity.valueMissing
+    ? "Email address is required."
+    : "Please enter a valid email address (e.g. adarsh@example.com).";
+  showEmailError(message);
+}
+
+emailInput.addEventListener("invalid", handleEmailInvalid);
+emailInput.addEventListener("input", () => {
+  if (emailInput.validity.valid) {
+    clearEmailError();
+  }
+});
+
 function validateContactForm(event) {
   event.preventDefault();
   const emailValue = emailInput.value.trim();
   formStatus.textContent = "";
 
   if (emailValue === "") {
-    emailError.textContent = "Email address is required.";
-    emailInput.classList.add("input-error");
-    emailInput.setAttribute("aria-invalid", "true");
+    showEmailError("Email address is required.");
     return;
   }
 
   if (!isValidEmail(emailValue)) {
-    emailError.textContent = "Please enter a valid email address (e.g. adarsh@example.com).";
-    emailInput.classList.add("input-error");
-    emailInput.setAttribute("aria-invalid", "true");
+    showEmailError("Please enter a valid email address (e.g. adarsh@example.com).");
     return;
   }
 
-  emailError.textContent = "";
-  emailInput.classList.remove("input-error");
-  emailInput.removeAttribute("aria-invalid");
+  clearEmailError();
   formStatus.textContent = "Demo check passed! Email format is valid.";
   contactForm.reset();
 }
